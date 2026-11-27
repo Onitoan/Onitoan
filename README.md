@@ -49,7 +49,7 @@ Este GitHub reúne um pouco de tudo isso. Alguns projetos estão concluídos, ou
 
 
  ##### 🌎 Vamos trocar ideias?
-<p align='center'>
+
 <a href='https://www.linkedin.com/in/antonio-inacio-037045177' ><img src='https://i.imgur.com/GSm9wb9.png' alt='linkedin' height='40'>
 <a href='https://onitoan.github.io/portifolio/' ><img src='https://i.imgur.com/LhlAnqP.png' alt='portifolio' height='40'>
 <a href='https://wa.me/55021992343401' ><img src='https://i.imgur.com/Clop6GZ.png' alt='whatsapp' height='38'>
