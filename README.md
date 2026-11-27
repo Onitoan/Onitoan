@@ -6,33 +6,23 @@
 </p>
 
 Sou Engenheiro de Produção por formação, curioso por natureza e apaixonado por tecnologia.
-
 Gosto de entender problemas, enxergar oportunidades e descobrir como a tecnologia pode tornar as coisas mais simples, inteligentes e eficientes.
-
 Atualmente, meu foco está em Inteligência Artificial, automação de processos, desenvolvimento de sistemas e integração de tecnologias. Tenho explorado principalmente como utilizar IA para acelerar o desenvolvimento de soluções e transformar tarefas complexas em ferramentas práticas.
-
 Mas não espere encontrar apenas projetos corporativos por aqui. Este espaço também é meu laboratório de ideias: tem projetos de Comercial, Marketing, Logística, análise de dados, jogos, experimentos e outras coisas que provavelmente começaram com um simples "e se eu tentasse fazer isso?".
 
-🚀 O que você vai encontrar por aqui?
+##### 🚀 O que você vai encontrar por aqui?
 
-🤖 Inteligência Artificial: aplicações práticas de IA, agentes e ferramentas inteligentes.
+* Inteligência Artificial: aplicações práticas de IA, agentes e ferramentas inteligentes.</br>
+* Automações: otimização de processos e eliminação de tarefas repetitivas.</br>
+* Desenvolvimento: sistemas, aplicações web, ferramentas e integrações.</br>
+* Dados e Negócios: soluções para inteligência comercial, marketing e tomada de decisão.</br>
+* Projetos pessoais: jogos, experimentos e ideias que resolvi tirar do papel.</br>
 
-⚙️ Automações: otimização de processos e eliminação de tarefas repetitivas.
-
-💻 Desenvolvimento: sistemas, aplicações web, ferramentas e integrações.
-
-📊 Dados e Negócios: soluções para inteligência comercial, marketing e tomada de decisão.
-
-🎮 Projetos pessoais: jogos, experimentos e ideias que resolvi tirar do papel.
-
-🧠 Minha forma de pensar
+##### 🧠 Minha forma de pensar
 
 Não acredito que tecnologia deva existir apenas pela tecnologia.
-
 Gosto de entender o problema antes de pensar na solução. Acredito que boas ferramentas não precisam ser complicadas e que a IA está ampliando as possibilidades do que uma pessoa curiosa e disposta a aprender consegue construir.
-
 Não tenho a pretensão de saber tudo. Prefiro experimentar, testar, errar, aprender e construir.
-
 Este GitHub reúne um pouco de tudo isso. Alguns projetos estão concluídos, outros em desenvolvimento e alguns são apenas experimentos. Todos fazem parte do processo.
 </br>
 
@@ -44,9 +34,6 @@ Este GitHub reúne um pouco de tudo isso. Alguns projetos estão concluídos, ou
 </br>
 
 </br>
-
-</br>
-
 
  ##### 🌎 Vamos trocar ideias?
 
