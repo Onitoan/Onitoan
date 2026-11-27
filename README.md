@@ -26,12 +26,8 @@ Não tenho a pretensão de saber tudo. Prefiro experimentar, testar, errar, apre
 Este GitHub reúne um pouco de tudo isso. Alguns projetos estão concluídos, outros em desenvolvimento e alguns são apenas experimentos. Todos fazem parte do processo.
 </br>
 
-</br>
-
  ##### 🛠️ Tecnologias e ferramentas:
 <img src="https://user-images.githubusercontent.com/74038190/240304586-d48893bd-0757-481c-8d7e-ba3e163feae7.png"/>
-
-</br>
 
 </br>
 
